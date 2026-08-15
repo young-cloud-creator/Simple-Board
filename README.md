@@ -1,8 +1,12 @@
+
+
 # Simple Board
 
 Simple Board是一款使用Flutter开发的跨平台画板程序，提供对自由线条、矩形、圆形、椭圆、三角形、直线等多种图形的绘制功能，此外，还具有插入文字、复制粘贴图形、撤销操作和清空画板的功能。
 
 可以在 [young-cloud-creator.github.io/Simple-Board](https://young-cloud-creator.github.io/Simple-Board/) 在线体验Web版Simple Board，也可以在 [Releases](https://github.com/young-cloud-creator/Simple-Board/releases/) 页面下载Android或macOS版应用。
+
+运行前请确保已安装 Flutter SDK（版本 >= 3.0.0），并在项目根目录执行 `flutter pub get`。
 
 ## 界面展示
 
